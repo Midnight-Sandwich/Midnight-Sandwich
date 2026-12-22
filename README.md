@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Midnight-Sandwich
-- 👀 I’m interested in backpacking, fishing and gaming
-- 🌱 I’m currently learning Python 
+- 👀 I’m interested in backpacking, fishing and psychology 
+- 🌱 I’m currently learning M365 nonsense 
 
 <!---
 Midnight-Sandwich/Midnight-Sandwich is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
